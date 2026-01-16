@@ -1,4 +1,4 @@
-# Flutter Social Media Moderation and Analysis App
+# THE COMMENT BLOCKER
 This Flutter project is a comprehensive social media moderation and analysis application designed for various platforms including Instagram, Reddit, and YouTube. The app offers a range of features such as comment scraping, caption moderation, misinformation detection, and analysis of social media posts. Each social media platform is catered to with specific Dart files and functionalities.
 
 # Key Features:
